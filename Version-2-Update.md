@@ -20,3 +20,14 @@ This button will connect using your ~/.irods setup.
 
 ### Added ability to hide configuration menu.
 https://gyazo.com/11be1da0f0c86903ab2399b625954e57
+
+
+***
+
+### Connection info will default to Cyverse Irods
+
+If you have used previous versions you may need clear your cookies to see this change
+
+
+***
+
