@@ -40,3 +40,12 @@ Now using simple Material Design CSS library.
 2. Password will not be visible on all browsers
 3. Fixed issue with home button not working
 4. Updated how creating new files works
+
+***
+###
+
+Requirements:
+1. Uninstall all previous versions
+2. pip install jupyterlab_irods==2.0.0
+3. jupyter labextension install ijab@2.0.0
+4. jupyter serverextension enable --py jupyterlab_irods
