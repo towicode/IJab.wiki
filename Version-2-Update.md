@@ -1,0 +1,22 @@
+### Added new Loading bar to show progress.
+
+
+This loading bar will be displayed whenever a network request is pending. 
+For certain requests the webpage will lock itself (Gray screen)
+https://i.gyazo.com/fc0961d47d85534e7ebd96bf947ace84.mp4
+
+
+
+***
+
+### Added new button to connect with ICommands (~/.irods)
+
+
+This button will connect using your ~/.irods setup.
+![test](https://gyazo.com/6aeb441a3e5ddebe4f84bab6ec3da33a.png)
+
+
+***
+
+### Added ability to hide configuration menu.
+https://gyazo.com/11be1da0f0c86903ab2399b625954e57
