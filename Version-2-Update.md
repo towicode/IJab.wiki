@@ -31,3 +31,7 @@ If you have used previous versions you may need clear your cookies to see this c
 
 ***
 
+
+### Updated overall theme
+
+Now using simple Material Design CSS library.
