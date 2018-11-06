@@ -5,8 +5,6 @@ This loading bar will be displayed whenever a network request is pending.
 For certain requests the webpage will lock itself (Gray screen)
 https://i.gyazo.com/fc0961d47d85534e7ebd96bf947ace84.mp4
 
-
-
 ***
 
 ### Added new button to connect with ICommands (~/.irods)
@@ -21,7 +19,6 @@ This button will connect using your ~/.irods setup.
 ### Added ability to hide configuration menu.
 https://gyazo.com/11be1da0f0c86903ab2399b625954e57
 
-
 ***
 
 ### Connection info will default to Cyverse Irods
@@ -35,3 +32,11 @@ If you have used previous versions you may need clear your cookies to see this c
 ### Updated overall theme
 
 Now using simple Material Design CSS library.
+
+*** 
+
+### Others
+1. Added notice to let user know when they aren't connected
+2. Password will not be visible on all browsers
+3. Fixed issue with home button not working
+4. Updated how creating new files works
