@@ -49,3 +49,4 @@ Requirements:
 2. pip install jupyterlab_irods==2.0.0
 3. jupyter labextension install ijab@2.0.0
 4. jupyter serverextension enable --py jupyterlab_irods
+5. currently requires jupyterlab 35.3 if you need a lower version supported please open up an issue and i'll get to it as soon as possible
